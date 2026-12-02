@@ -177,7 +177,7 @@ $('#tabs').innerHTML = C.map(c => `
   >
     <span class="slot" aria-hidden="true">
       <img
-        src="${c.cover}"
+        src="${c.logo}"
         style="width: 100%; height: 100%;"
         loading="lazy"
         fetchpriority="low"
